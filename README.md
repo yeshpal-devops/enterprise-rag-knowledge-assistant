@@ -1,7 +1,10 @@
 # Enterprise RAG Knowledge Assistant
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![Enterprise Knowledge Assistant — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/enterprise-rag-knowledge-assistant)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 Lexical retrieval using IDF-weighted overlap, citation IDs and abstention. A synthetic corpus of operational policies supplies extracts; no vector database, genuine corporate documents or professional model-performance claims. Run the CLI from this repository root.
 
@@ -27,6 +30,8 @@ Set OPENAI_API_KEY and OPENAI_MODEL securely in your environment and use synthet
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `rag/__init__.py`
 - `rag/assistant.py`
 - `rag/corpus.json`
